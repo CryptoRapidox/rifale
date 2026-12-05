@@ -1,6 +1,6 @@
 /* Rifale Education — çevrimdışı çalışma için basit önbellek.
    Yeni sürüm yayınlarken SURUM değerini artır; eski önbellek silinir. */
-const SURUM = "rifale-1.7.1";
+const SURUM = "rifale-1.7.2";
 const DOSYALAR = ["./", "./index.html", "./manifest.webmanifest", "./gizlilik.html",
   "./ikon-192.png", "./ikon-512.png", "./ikon-maskeli-512.png", "./apple-touch-icon.png"];
 
